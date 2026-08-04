@@ -1,750 +1,1549 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="./h.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  </head>
-  <body>
-    <header class="hd">
-      <div class="cn">
-        <div class="tb">
-          <div class="tl">
-            <span class="lc">Shahar: Toshkent</span>
-            <a href="#" class="lk"
-              >Buyurtmangizni 1 kunda bepul yetkazib beramiz!</a
-            >
-          </div>
-          <div class="tr">
-            <span>Buyurtmangizni 1 kunda bepul yetkazib beramiz!</span>
-            <a href="#" class="lk">Savol-javoblar</a>
-            <a href="#" class="lk">Buyurtmalarim</a>
-            <div class="div">
-              <img src="span.icon__selected-before_margin.png" alt="" />
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzum Market - Figma Layout</title>
+    <link rel="stylesheet" href="./h.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    
+
+    
+        <div class="top-bar">
+            <div class="top-bar-container">
+                <div class="top-bar-left">
+                    <span class="city-select">Shahar: <strong>Toshkent</strong></span>
+                    <a href="#">Topshirish punktlari</a>
+                </div>
+                <div class="top-bar-center">
+                    <span>Buyurtmangizni 1 kunda bepul yetkazib beramiz!</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#">Savol-javoblar</a>
+                    <a href="#">Buyurtmalarim</a>
+                    <span class="lang-select">🇺🇿 O'zbekcha</span>
+                </div>
             </div>
-            <a href="" class="lk">O'zbekcha</a>
-          </div>
         </div>
 
-        <div class="mc">
-          <img src="div.middle-header-main-logo.png" alt="" />
-
-          <button class="cb"><span class="ic"></span> 📝Katalog</button>
-          <input type="text" />
-          <button
-            style="
-              background-color: blue;
-              border-radius: 6px;
-              color: white;
-              cursor: pointer;
-            "
-          >
-            surch
-          </button>
-
-          <nav class="nv">
-            <a href="#" class="nk">Muddatli to'lov</a>
-            <a href="#" class="nk">Elektronika</a>
-            <a href="#" class="nk">Maishiy texnika</a>
-            <a href="#" class="nk">Kiyim</a>
-            <a href="#" class="nk">Poyabzallar</a>
-            <a href="#" class="nk">Aksessuarlar</a>
-            <a href="#" class="nk">Go'zallik</a>
-            <a href="#" class="nk">Salomatlik</a>
-          </nav>
-
-          <div class="ac">
-            <a href="#" class="ab">👤 Kirish</a>
-            <a href="#" class="ab">❤️ Saralangan</a>
-            <a href="#" class="ab">🛒 Savatcha</a>
-          </div>
-          <p>yana∇</p>
+        <div class="main-header">
+            <div class="header-container">
+                <div class="logo">
+                    <span class="logo-icon">🟪</span>
+                    <strong>uzum market</strong>
+                </div>
+                <button class="catalog-btn">
+                    <span class="catalog-icon">📦</span> Katalog
+                </button>
+                <div class="search-box">
+                    <input type="text" placeholder="Mahsulotlar va turkumlar bo'yicha qidirish">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="action-item">👤 Kirish</a>
+                    <a href="#" class="action-item">❤️ Saralangan</a>
+                    <a href="#" class="action-item">🛍️ Savat</a>
+                </div>
+            </div>
         </div>
-      </div>
+
+        <nav class="nav-categories">
+            <div class="nav-container">
+                <a href="#" class="nav-link special">🔴 Muddatli to'lov</a>
+                <a href="#" class="nav-link">Elektronika</a>
+                <a href="#" class="nav-link">Maishiy texnika</a>
+                <a href="#" class="nav-link">Kiyim</a>
+                <a href="#" class="nav-link">Poyabzallar</a>
+                <a href="#" class="nav-link">Aksessuarlar</a>
+                <a href="#" class="nav-link">Go'zallik va parvarish</a>
+                <a href="#" class="nav-link">Salomatlik</a>
+                <a href="#" class="nav-link">Uy-ro'zg'or buyumlari</a>
+                <a href="#" class="nav-link">Qurilish va ta'mirlash</a>
+                <a href="#" class="nav-link more">Yana <span>▼</span></a>
+            </div>
+        </nav>
     </header>
-    <h1>Arzon narxlar</h1>
-    <section class="ds">
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
 
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
+    <main class="main-content">
+        <div class="main-page-builder">
 
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
+            <div class="carousel-wrapper">
+                <div class="carousel-offer-main">
+                    <h2>Katta Aksiyalar Banneri</h2>
+                </div>
+            </div>
+
+            <section class="banner-block">
+                <div class="section-title">
+                    <span>Arzon narxlar</span>
+                    <a href="#">Hammasini ko'rish &gt;</a>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">📱</div>
+                        <div class="product-info">
+                            <div class="product-name">Smartphone X Pro 128GB</div>
+                            <div class="product-price">2 499 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧥</div>
+                        <div class="product-info">
+                            <div class="product-name">Kuzgi Erkaklar Kurtkasi</div>
+                            <div class="product-price">320 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧼</div>
+                        <div class="product-info">
+                            <div class="product-name">Suyuq kir yuvish vositasi</div>
+                            <div class="product-price">45 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍫</div>
+                        <div class="product-info">
+                            <div class="product-name">Shokolad to'plami Milka</div>
+                            <div class="product-price">23 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">👟</div>
+                        <div class="product-info">
+                            <div class="product-name">Erkaklar krossovasi</div>
+                            <div class="product-price">189 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎒</div>
+                        <div class="product-info">
+                            <div class="product-name">Maktab va sayohat ryukzaki</div>
+                            <div class="product-price">115 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🕶️</div>
+                        <div class="product-info">
+                            <div class="product-name">Quyoshdan himoya ko'zoynagi</div>
+                            <div class="product-price">65 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧦</div>
+                        <div class="product-info">
+                            <div class="product-name">Paxtali paypoqlar to'plami (5 juft)</div>
+                            <div class="product-price">29 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">☕</div>
+                        <div class="product-info">
+                            <div class="product-name">Termos krujka zanglamas po'lat</div>
+                            <div class="product-price">55 000 so'm</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="banner-block">
+                <div class="section-title">
+                    <span>Elektronika</span>
+                    <a href="#">Hammasini ko'rish &gt;</a>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🖥️</div>
+                        <div class="product-info">
+                            <div class="product-name">Monitor Gaming 27" IPS</div>
+                            <div class="product-price">1 890 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🔊</div>
+                        <div class="product-info">
+                            <div class="product-name">Smart Kolonka Alisa</div>
+                            <div class="product-price">690 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🖱️</div>
+                        <div class="product-info">
+                            <div class="product-name">Simsiz sichqoncha RGB</div>
+                            <div class="product-price">120 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🔋</div>
+                        <div class="product-info">
+                            <div class="product-name">Powerbank 20000 mAh</div>
+                            <div class="product-price">250 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🕹️</div>
+                        <div class="product-info">
+                            <div class="product-name">Gamepad PS5 Wireless</div>
+                            <div class="product-price">850 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">💻</div>
+                        <div class="product-info">
+                            <div class="product-name">Noutbuk Ultrabook 15.6" IPS</div>
+                            <div class="product-price">5 300 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">⌚</div>
+
+    </header>
+
+    <main class="main-content">
+        <div class="main-page-builder">
+
+            <div class="carousel-wrapper">
+                <div class="carousel-offer-main">
+                    <h2>Katta Aksiyalar Banneri</h2>
+                </div>
+            </div>
+
+            <section class="banner-block">
+                <div class="section-title">
+                    <span>Arzon narxlar</span>
+                    <a href="#">Hammasini ko'rish &gt;</a>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">📱</div>
+                        <div class="product-info">
+                            <div class="product-name">Smartphone X Pro 128GB</div>
+                            <div class="product-price">2 499 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-name">Wireless Headphones ANC</div>
+                            <div class="product-price">450 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧥</div>
+                        <div class="product-info">
+                            <div class="product-name">Kuzgi Erkaklar Kurtkasi</div>
+                            <div class="product-price">320 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧼</div>
+                        <div class="product-info">
+                            <div class="product-name">Suyuq kir yuvish vositasi</div>
+                            <div class="product-price">45 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍫</div>
+                        <div class="product-info">
+                            <div class="product-name">Shokolad to'plami Milka</div>
+                            <div class="product-price">23 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">👟</div>
+                        <div class="product-info">
+                            <div class="product-name">Erkaklar krossovasi</div>
+                            <div class="product-price">189 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎒</div>
+                        <div class="product-info">
+                            <div class="product-name">Maktab va sayohat ryukzaki</div>
+                            <div class="product-price">115 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🕶️</div>
+                        <div class="product-info">
+                            <div class="product-name">Quyoshdan himoya ko'zoynagi</div>
+                            <div class="product-price">65 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧦</div>
+                        <div class="product-info">
+                            <div class="product-name">Paxtali paypoqlar to'plami (5 juft)</div>
+                            <div class="product-price">29 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">☕</div>
+                        <div class="product-info">
+                            <div class="product-name">Termos krujka zanglamas po'lat</div>
+                            <div class="product-price">55 000 so'm</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="banner-block">
+                <div class="section-title">
+                    <span>Elektronika</span>
+                    <a href="#">Hammasini ko'rish &gt;</a>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🖥️</div>
+                        <div class="product-info">
+                            <div class="product-name">Monitor Gaming 27" IPS</div>
+                            <div class="product-price">1 890 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🔊</div>
+                        <div class="product-info">
+                            <div class="product-name">Smart Kolonka Alisa</div>
+                            <div class="product-price">690 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🖱️</div>
+                        <div class="product-info">
+                            <div class="product-name">Simsiz sichqoncha RGB</div>
+                            <div class="product-price">120 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🔋</div>
+                        <div class="product-info">
+                            <div class="product-name">Powerbank 20000 mAh</div>
+                            <div class="product-price">250 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🕹️</div>
+                        <div class="product-info">
+                            <div class="product-name">Gamepad PS5 Wireless</div>
+                            <div class="product-price">850 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">💻</div>
+                        <div class="product-info">
+                            <div class="product-name">Noutbuk Ultrabook 15.6" IPS</div>
+                            <div class="product-price">5 300 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">⌚</div>
+                        <div class="product-info">
+                            <div class="product-name">Smart soat AMOLED ekran</div>
+                            <div class="product-price">399 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🖨️</div>
+                        <div class="product-info">
+                            <div class="product-name">Ko'p funksiyali printer 3-in-1</div>
+                            <div class="product-price">1 650 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🗺️</div>
+                        <div class="product-info">
+                            <div class="product-name">Katta o'yin sichqoncha gilamchasi</div>
+                            <div class="product-price">45 000 so'm</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">💡</div>
+                        <div class="product-info">
+                            <div class="product-name">Smart RGB svetodiodli lenta</div>
+                            <div class="product-price">85 000 so'm</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
         </div>
+    </main>
 
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (10).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Uzum Market. Barcha huquqlar himoyalangan.</p>
         </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (11).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (13).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (14).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (15).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (16).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-        <br /><br /><br />
-        <div class="button"><button>Yana ko'rsatsh 20</button></div>
-        <br /><br /><br />
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-      <div class="product-card">
-        <img src="div.product-card-image (9).png" alt="Oila tanlovi" />
-
-        <p class="title">Kungaboqar yog'i Oila tanlovi...</p>
-
-        <div class="sh">
-          <span class="star">★</span>
-          <span class="rating">4.9</span>
-          <span class="comments-count">(14 002 sharh)</span>
-        </div>
-
-        <div class="price">13 000 so'm</div>
-      </div>
-  
-    </section>
-    <footer>
-      <div class="das">
-        <h3>biz haqmzda</h3>
-        <p>Topshirish punktlari</p>
-        <p>Vakansiyalar</p>
-      </div>
-      <div class="das">
-        <h3>Foydalanuvchilarga</h3>
-        <p>Biz bilan bog'lanish</p>
-        <p>Savol-Javob</p>
-      </div>
-      <div class="das">
-        <h3>Tadbirkorlarga</h3>
-        <p>Uzumda soting</p>
-        <p>Sotuvchi kabinetiga kirish</p>
-      </div>
-      <div class="das">
-        <h3>Ilovani yuklab olish</h3>
-        <h3>AppStore</h3>
-        <img src="Link.png" alt="">
-        <i class="fa-brands fa-instagram"></i>
-        <i class="fa-brands fa-telegram"></i>
-        <i class="fa-brands fa-youtube"></i>
-        <i class="fa-brands fa-facebook"></i>
-      </div>
     </footer>
-  </body>
+
+</body>
 </html>
