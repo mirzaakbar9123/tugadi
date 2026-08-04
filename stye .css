@@ -1,0 +1,159 @@
+/* ==========================================
+   BREAKPOINTLAR (Desktop First)
+   max-width ishlatiladi
+========================================== */
+
+/* 1200px va undan kichik (Kichik Desktop) */
+@media (max-width: 1200px) {
+}
+
+/* 992px va undan kichik (Laptop) */
+@media (max-width: 992px) {
+}
+
+/* 768px va undan kichik (Tablet) */
+@media (max-width: 768px) {
+}
+
+/* 576px va undan kichik (Mobile) */
+@media (max-width: 576px) {
+}
+
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: sans-serif;
+ list-style: none;
+ text-decoration: none;
+}
+
+#header {
+ position: fixed;
+ top: 0;
+ width: 100%;
+ display: flex;
+ align-items: center;
+ justify-content: space-around;
+ padding: 20px;
+}
+.headerItems {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 40px;
+}
+.logo {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 50px;
+ height: 50px;
+ border-radius: 50%;
+ background-color: #5e87eb;
+ color: white;
+}
+.headerItems a {
+ color: #121212;
+}
+.headerBtns button {
+ border: none;
+ padding: 15px 25px;
+ background-color: #5e87eb;
+ color: white;
+ border-radius: 30px;
+ cursor: pointer;
+ margin-right: 15px;
+ transition: all 100ms linear;
+}
+.headerBtns button:hover {
+ transform: scale(1.1);
+}
+
+/* 2.Hero */
+#hero {
+ height: 100vh;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+#hero img {
+ width: 35%;
+}
+.heroInfo {
+ width: 600px;
+}
+.heroInfo h1 {
+ font-size: 36px;
+ margin-bottom: 31px;
+}
+.heroInfo span {
+ color: #5e87eb;
+}
+.heroInfo p {
+ opacity: 50%;
+ margin-bottom: 40px;
+}
+.heroBtns button {
+ padding: 22px 38px;
+ border-radius: 30px;
+ border: none;
+ cursor: pointer;
+ transition: all 100ms linear;
+}
+.heroBtns button:hover {
+ transform: scale(1.1);
+}
+.heroBtn1 {
+ box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+ background-color: white;
+ color: #5e87eb;
+ font-weight: 700;
+ margin-right: 24px;
+}
+.heroBtn2 {
+ box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+ background-color: #5e87eb;
+ color: white;
+ font-weight: 700;
+ margin-right: 24px;
+}
+
+#barBtn {
+ border: none;
+ background: transparent;
+ font-size: 18px;
+ cursor: pointer;
+ transition: all 100ms linear;
+}
+
+#barBtn:hover {
+ transform: scale(1.1);
+ color: #5e87eb;
+}
+#barBtn:active {
+ transform: scale(0.9);
+ color: red;
+}
+
+/* 992px va undan kichik (Laptop) */
+@media (max-width: 992px) {
+
+  .hero img{
+    display: none;
+  }
+}
+
+/* 768px va undan kichik (Tablet) */
+@media (max-width: 768px) {
+  #hero{
+    text-align: center;
+  }
+}
+@media (max-width: 576px){
+  .heroInfo p{
+    width: 400px;
+    font-size: 14px;
+  }
+   
+}

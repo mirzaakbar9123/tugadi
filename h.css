@@ -1,0 +1,165 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.hd {
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  width: 100%;
+}
+
+.cn {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.tb {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #555;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tl,
+.tr {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.lk {
+  color: #333;
+  text-decoration: none;
+}
+
+.lk:hover {
+  text-decoration: underline;
+}
+
+.mc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  gap: 20px;
+}
+
+.lg {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+
+.lz {
+  color: #7000ff;
+}
+
+.cb {
+  background-color: #f0efff;
+  color: #7000ff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nv {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nk {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.nk:hover {
+  color: #7000ff;
+}
+.das{
+  padding-left: 10%;
+}
+.ac {
+  display: flex;
+  gap: 15px;
+}
+footer{
+  display: flex;
+  gap: 42px;
+  width: 100%;
+}
+.fa-instagram{
+background-color: red;
+}
+.fa-telegram{
+  background-color: #7000ff;
+}
+.fa-youtube{
+  background-color: red;
+}
+.fa-facebook{
+  background-color: #7000ff;
+}
+.ab {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.ds {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 55px;
+  width: 70%;
+  margin: 0 auto;
+}
+#vh{
+  width: 100%;
+}
+#vh img{
+  width: 100%;
+}
+.fr{
+  width: 100%;
+  
+}
+.tr{
+  width: 100%;
+}
+
+.button{
+ margin: 0 auto;
+}
+@media (max-width: 992px) {
+  .tb {
+    display: none;
+  }
+
+  .mc {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .nv {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 8px;
+  }
+  
+}
